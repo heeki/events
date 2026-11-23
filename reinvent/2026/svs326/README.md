@@ -1,4 +1,4 @@
-## SVS326 | Thinking agentic: What developers using Serverless need to know
+## [SVS326](https://registration.awsevents.com/flow/awsevents/reinvent2026/eventcatalog/page/eventcatalog?search=SVS326) | Thinking agentic: What developers using Serverless need to know
 AWS re:Invent 2026
 
 ### Session Type
@@ -26,7 +26,7 @@ You've been building event-driven, async systems for years. Agents are a new typ
 ### Resources
 
 #### Slides
- - [Session presentation slides]()
+ - [Session presentation slides]() (pending)
 
 #### Blogs
  -
