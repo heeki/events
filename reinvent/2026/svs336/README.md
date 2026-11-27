@@ -28,5 +28,5 @@ Agents are moving from demos to production, and the compute you pick shapes secu
 #### Blogs
  -
 
-#### GitHub samples
- -
+#### Workshops
+ - [Running AI agent-generated code securely](https://awsworkshop.io/lambda/microvms?trk=8ef79e3f-dc59-4b16-ad7b-e28c993d21b1&sc_channel=el)
